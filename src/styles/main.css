@@ -1,0 +1,200 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+body {
+  background: #0f0f0f;
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+
+
+
+/* =========================
+   GRID LAYOUT
+========================= */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.hero {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #aaa;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+
+/* =========================
+   MOVIE CARD
+========================= */
+.movie-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.movie-card img {
+  width: 100%;
+  display: block;
+}
+
+/* Hover animation */
+.movie-card:hover {
+  transform: scale(1.08);
+}
+
+
+/* =========================
+   CARD OVERLAY
+========================= */
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 10px;
+
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.9),
+    transparent
+  );
+
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.movie-card:hover .overlay {
+  opacity: 1;
+}
+
+
+/* =========================
+   FAVORITE BUTTON
+========================= */
+.fav-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 40px;
+  background: black;
+}
+
+/* LOGO */
+.logo {
+  font-size: 22px;
+  color: white;
+  font-weight: bold;
+}
+
+/* LINKS CONTAINER */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* 🔥 THIS FIXES YOUR CRAMPED LINKS */
+}
+
+/* LINKS */
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+/* SEARCH IN NAVBAR */
+.nav-search {
+  width: 300px;
+  padding: 8px 15px;
+
+  border-radius: 20px;
+  border: none;
+  outline: none;
+
+  font-size: 14px;
+}
+
+/* ALIGN NAVBAR */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.nav-links a:hover {
+  color: #e50914;
+}
+
+.theme-btn {
+  padding: 6px 10px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background: #222;
+  color: white;
+}
+
+body.light .theme-btn {
+  background: #ddd;
+  color: black;
+}
+
+
+/* =========================
+   LIGHT THEME
+========================= */
+body.light {
+  background: white;
+  color: black;
+}
+
+/* =========================
+   SEARCH BAR
+========================= */
+.search-bar {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.search-bar input {
+  width: 350px;
+  padding: 12px 20px;
+
+  border-radius: 25px;
+  border: none;
+  outline: none;
+
+  font-size: 14px;
+}
